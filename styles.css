@@ -1,0 +1,86 @@
+/* ══════════════════════════════
+   RESET
+══════════════════════════════ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ══════════════════════════════
+   BODY
+══════════════════════════════ */
+body {
+    background-color: rgb(186, 221, 221);
+    font-family: Georgia, serif;
+}
+
+/* ══════════════════════════════
+   MAIN CONTAINER
+══════════════════════════════ */
+.main-container {
+    margin: 0 40px;
+}
+
+/* ══════════════════════════════
+   HEADER
+══════════════════════════════ */
+header {
+    margin-bottom: 20px;
+}
+
+header .information {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header .information h1 {
+    font-size: 2rem;
+    color: #1b1b32;
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+
+header .information p {
+    color: #555;
+    font-size: 1rem;
+}
+
+/* ══════════════════════════════
+   NAVBAR
+══════════════════════════════ */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1b1b32;
+    border-radius: 10px;
+    padding: 12px 20px;
+}
+
+nav .logo span {
+    color: #f1be32;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+nav .link ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+nav .link ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+nav .link ul li a:hover {
+    color: #f1be32;
+}
+
+/* ══════════════════════════════
+   MAIN
+══════════════════════════
